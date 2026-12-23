@@ -1,0 +1,1 @@
+Removed the version from the documentation title.
