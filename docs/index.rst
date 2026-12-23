@@ -152,6 +152,18 @@ on a CI/build server).
 * ``TWINE_NON_INTERACTIVE`` - Do not interactively prompt for username/password
   if the required credentials are missing.
 
+SSL certificates
+^^^^^^^^^^^^^^^^
+
+``--cert PATH`` (or the ``TWINE_CERT`` environment variable) selects an
+alternate CA bundle used to verify the repository's TLS certificate. Use it
+when the package index uses a private CA that is not trusted by the system.
+
+``--client-cert PATH`` selects a single PEM file containing both the client
+certificate and its private key, for package indexes that require mutual TLS.
+The two options are independent: ``--cert`` verifies the server, while
+``--client-cert`` identifies the client.
+
 Proxy Support
 ^^^^^^^^^^^^^
 
